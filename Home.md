@@ -1,1 +1,1 @@
-Welcome to the main wiki!
+Main is a meta-project for managing my other projects.
