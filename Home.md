@@ -13,6 +13,5 @@ Projects roughly in priority order (highest priority first are):
 * Physics::Ballistics perl modules
 * KS-derived perl modules
 * SketchMarkup
-* ALICE (PRIVATE)
 
-Zacl and CloudETL really should be my highest priorities, but the projects above it should be relatively short-term.
+Zacl and CloudETL really should be my highest priorities, but the projects above it should be relatively short-term, or at least drop in priority after their initial goals are met.
