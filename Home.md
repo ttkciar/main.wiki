@@ -15,6 +15,7 @@ Projects roughly in priority order (highest priority first):
    * File::Valet: Handy file operations (file locks, find_bin, find_temp, etc)
    * Net::SSH::Safe: Simple, robustness-centric SSH wrapper library
 * Parallel::RCVM: A concurrency framework (threads, processes, message-passing)
+* DrunkenFay: My fork of the venerable OddMuse wiki software
 * Pinkeye: Machine vision for realtime video object tracking
 * SketchMarkup: Developing a markup to wean me off my pen-and-paper notepad habit
 
