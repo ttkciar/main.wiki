@@ -7,11 +7,11 @@ I have too many open projects, and need a ticketing system to manage them.  Norm
 Projects roughly in priority order (highest priority first are):
 * OpenSSL modifications
 * OpenSSH modifications
-* Homebrew Laptop
-* CloudETL metaproject (PRIVATE)
 * Zacl
+* Homebrew Laptop
 * Physics::Ballistics perl modules
 * KS-derived perl modules
+* Pinkeye
 * SketchMarkup
 
-Zacl and CloudETL really should be my highest priorities, but the projects above it should be relatively short-term, or at least drop in priority after their initial goals are met.
+Zacl really should be my highest priority, but the projects above it should be relatively short-term, or at least drop in priority after their initial goals are met.
