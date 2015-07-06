@@ -5,8 +5,8 @@ Main contains no code.  It consists of issues, milestones, notes, and discussion
 I have too many open projects, and need a ticketing system to manage them.  Normally I use CVS as my source versioning system, but since GitHub provides a ticketing system, I'm using GitHub instead.
 
 Projects roughly in priority order (highest priority first):
-* OpenSSL modifications: NLFSR RNG wrapper and aes256-threefish-counter cipher
-* OpenSSH modifications: Incorporation of OpsenSSL aes256-threefish-counter cipher
+* OpenSSL modifications: NLFSR RNG wrapper and accordian One Time Pad cipher.
+* OpenSSH modifications: Incorporation of OpsenSSL One Time Pad cipher.
 * Zacl:  Zacl's A Concurrency Language
 * Homebrew Laptop
 * Physics::Ballistics perl modules
@@ -18,6 +18,7 @@ Projects roughly in priority order (highest priority first):
 * DrunkenFay: My fork of the venerable OddMuse wiki software
 * Pinkeye: Machine vision for realtime video object tracking
 * SketchMarkup: Developing a markup to wean me off my pen-and-paper notepad habit
+* DNS-Archive:  Crawling the IPv4 address space and recording hostnames.  Will build a searchable index eventually.
 
 Most of these are described in [my Wikipedia User page](https://en.wikipedia.org/wiki/User:TTK_Ciar).
 
